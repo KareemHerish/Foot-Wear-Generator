@@ -2,7 +2,7 @@
 
 A conditional GAN that generates grayscale footwear images for a chosen class: **Boot**, **Sandal** or **Shoe**. Includes the training notebook and a minimal Streamlit app.
 
-**Live demo:** [https://your-app-name.streamlit.app](https://foot-wear-generator.streamlit.app/)
+**Live demo:** https://foot-wear-generator.streamlit.app/
 
 ![Generated footwear](assets/final_results.png)
 
