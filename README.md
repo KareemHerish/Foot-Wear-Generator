@@ -1,4 +1,4 @@
-# Footwear Conditional GAN
+# Footwear Conditional GAN 
 
 A conditional GAN that generates grayscale footwear images for a chosen class: **Boot**, **Sandal** or **Shoe**. Includes the training notebook and a minimal Streamlit app.
 
